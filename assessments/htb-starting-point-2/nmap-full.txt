@@ -1,0 +1,10 @@
+Unable to find nmap-services!  Resorting to /etc/services
+Unable to find nmap-protocols!  Resorting to /etc/protocols
+Parse error in protocols file /etc/protocols line 68
+# Nmap 7.991 scan initiated Sun Dec 27 15:35:03 2026 as: /home/dexter/.local/lib/nmap-bin/nmap -Pn -sV --min-rate 1000 -p- -oN /home/dexter/security-lab/assessments/htb-starting-point-2/nmap-full.txt 10.129.125.127
+NSE: failed to initialize the script engine:
+could not locate nse_main.lua
+stack traceback:
+	[C]: in ?
+
+QUITTING!
