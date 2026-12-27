@@ -1,0 +1,10 @@
+Unable to find nmap-services!  Resorting to /etc/services
+Unable to find nmap-protocols!  Resorting to /etc/protocols
+Parse error in protocols file /etc/protocols line 68
+# Nmap 7.991 scan initiated Sun Dec 27 18:40:21 2026 as: /home/dexter/.local/lib/nmap-bin/nmap -Pn -p- --min-rate 1000 -oN /home/dexter/security-lab/recon/10.129.225.238_20261227_184017/nmap_full.txt 10.129.225.238
+Nmap scan report for 10.129.225.238
+Host is up (0.54s latency).
+All 65535 scanned ports on 10.129.225.238 are in ignored states.
+Not shown: 65412 filtered tcp ports (no-response), 123 filtered tcp ports (host-unreach)
+
+# Nmap done at Sun Dec 27 18:42:33 2026 -- 1 IP address (1 host up) scanned in 132.12 seconds
