@@ -1,0 +1,89 @@
+# Sensitive files - DO NOT COMMIT
+*.ovpn
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials*
+secrets*
+*.env
+.env.*
+password*
+*.password
+
+# VPN and network configs
+*.ovpn.*
+tun*.conf
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
+
+# Assessment artifacts (keep reports, exclude raw data)
+evidence/
+*.pcap
+*.pcapng
+*.cap
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Nmap and scanning output (keep reports only)
+*.gnmap
+*.xml
+scan-results/
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Wordlists (can be large, add specific ones if needed)
+wordlists/
+# But keep custom ones:
+!wordlists/custom*.txt
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OpenCode specific
+.opencode/
